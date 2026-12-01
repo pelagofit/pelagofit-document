@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="792" height="1314" viewBox="0 0 792 1314" font-family="Arial, sans-serif" fill="#172d3b" role="img" aria-labelledby="diagram-title">
+  <title id="diagram-title">Customer — Gym Member</title>
+  <style>
+.uml-boundary{fill:none;stroke:#8294a3;stroke-width:1}
+.uml-case{fill:#eef6fa;stroke:#34647b;stroke-width:1.2}
+.uml-association{fill:none;stroke:#526979;stroke-width:1.15}
+.uml-actor{fill:none;stroke:#172d3b;stroke-width:1.5;stroke-linecap:round}
+.uml-heading{font-weight:600}
+.uml-label{font-weight:400}
+  </style>
+  <rect width="792" height="1314" fill="#ffffff"/>
+  <g transform="translate(16 16)">
+    <title id="customer-group-0-title">Profile and Membership</title>
+    <desc id="customer-group-0-description">Member — View and update personal profile, View membership, validity period, and status, Receive expiration or restriction notices</desc>
+    <rect x="182" y="3" width="574" height="268" class="uml-boundary"/>
+    <text x="469" y="20" font-size="14" text-anchor="middle" class="uml-heading"><tspan x="469" dy="0">Profile and Membership</tspan></text>
+    <path d="M 102 145 L 207.5 145 L 313 68" class="uml-association"/>
+    <path d="M 102 145 L 207.5 145 L 313 145" class="uml-association"/>
+    <path d="M 102 145 L 207.5 145 L 313 222" class="uml-association"/>
+    <circle cx="91" cy="131" r="5" class="uml-actor"/>
+    <path d="M 91 136 v 17 m -11 -8 h 22 m -11 8 l -8 11 m 8 -11 l 8 11" class="uml-actor"/>
+    <text x="91" y="179" font-size="14" text-anchor="middle" class="uml-label"><tspan x="91" dy="0">Member</tspan></text>
+    <ellipse cx="469" cy="68" rx="156" ry="29" class="uml-case"/>
+    <text x="469" y="72" font-size="14" text-anchor="middle" class="uml-label"><tspan x="469" dy="0">View and update personal profile</tspan></text>
+    <ellipse cx="469" cy="145" rx="156" ry="29" class="uml-case"/>
+    <text x="469" y="140.5" font-size="14" text-anchor="middle" class="uml-label"><tspan x="469" dy="0">View membership, validity period,</tspan><tspan x="469" dy="17">and status</tspan></text>
+    <ellipse cx="469" cy="222" rx="156" ry="29" class="uml-case"/>
+    <text x="469" y="217.5" font-size="14" text-anchor="middle" class="uml-label"><tspan x="469" dy="0">Receive expiration or restriction</tspan><tspan x="469" dy="17">notices</tspan></text>
+  </g>
+  <g transform="translate(16 301)">
+    <title id="customer-group-1-title">Training, Nutrition, and Body Measurements</title>
+    <desc id="customer-group-1-description">Member — View PT sessions, exercises, and meal plans, Track measurements and view progress charts, Enter or receive body measurements, View calorie intake and expenditure, Log meals and calories</desc>
+    <rect x="182" y="3" width="574" height="422" class="uml-boundary"/>
+    <text x="469" y="20" font-size="14" text-anchor="middle" class="uml-heading"><tspan x="469" dy="0">Training, Nutrition, and Body Measurements</tspan></text>
+    <path d="M 102 222 L 207.5 222 L 313 68" class="uml-association"/>
+    <path d="M 102 222 L 207.5 222 L 313 145" class="uml-association"/>
+    <path d="M 102 222 L 207.5 222 L 313 222" class="uml-association"/>
+    <path d="M 102 222 L 207.5 222 L 313 299" class="uml-association"/>
+    <path d="M 102 222 L 207.5 222 L 313 376" class="uml-association"/>
+    <circle cx="91" cy="208" r="5" class="uml-actor"/>
+    <path d="M 91 213 v 17 m -11 -8 h 22 m -11 8 l -8 11 m 8 -11 l 8 11" class="uml-actor"/>
+    <text x="91" y="256" font-size="14" text-anchor="middle" class="uml-label"><tspan x="91" dy="0">Member</tspan></text>
+    <ellipse cx="469" cy="68" rx="156" ry="29" class="uml-case"/>
+    <text x="469" y="63.5" font-size="14" text-anchor="middle" class="uml-label"><tspan x="469" dy="0">View PT sessions, exercises, and</tspan><tspan x="469" dy="17">meal plans</tspan></text>
+    <ellipse cx="469" cy="145" rx="156" ry="29" class="uml-case"/>
+    <text x="469" y="140.5" font-size="14" text-anchor="middle" class="uml-label"><tspan x="469" dy="0">Track measurements and view</tspan><tspan x="469" dy="17">progress charts</tspan></text>
+    <ellipse cx="469" cy="222" rx="156" ry="29" class="uml-case"/>
+    <text x="469" y="217.5" font-size="14" text-anchor="middle" class="uml-label"><tspan x="469" dy="0">Enter or receive body</tspan><tspan x="469" dy="17">measurements</tspan></text>
+    <ellipse cx="469" cy="299" rx="156" ry="29" class="uml-case"/>
+    <text x="469" y="303" font-size="14" text-anchor="middle" class="uml-label"><tspan x="469" dy="0">View calorie intake and expenditure</tspan></text>
+    <ellipse cx="469" cy="376" rx="156" ry="29" class="uml-case"/>
+    <text x="469" y="380" font-size="14" text-anchor="middle" class="uml-label"><tspan x="469" dy="0">Log meals and calories</tspan></text>
+  </g>
+  <g transform="translate(16 740)">
+    <title id="customer-group-2-title">Shopping and Payments</title>
+    <desc id="customer-group-2-description">Member — Browse the gym&apos;s products, Place and track orders, Pay for memberships, PT packages, or orders, View transaction and refund history</desc>
+    <rect x="182" y="3" width="574" height="345" class="uml-boundary"/>
+    <text x="469" y="20" font-size="14" text-anchor="middle" class="uml-heading"><tspan x="469" dy="0">Shopping and Payments</tspan></text>
+    <path d="M 102 183.5 L 207.5 183.5 L 313 68" class="uml-association"/>
+    <path d="M 102 183.5 L 207.5 183.5 L 313 145" class="uml-association"/>
+    <path d="M 102 183.5 L 207.5 183.5 L 313 222" class="uml-association"/>
+    <path d="M 102 183.5 L 207.5 183.5 L 313 299" class="uml-association"/>
+    <circle cx="91" cy="169.5" r="5" class="uml-actor"/>
+    <path d="M 91 174.5 v 17 m -11 -8 h 22 m -11 8 l -8 11 m 8 -11 l 8 11" class="uml-actor"/>
+    <text x="91" y="217.5" font-size="14" text-anchor="middle" class="uml-label"><tspan x="91" dy="0">Member</tspan></text>
+    <ellipse cx="469" cy="68" rx="156" ry="29" class="uml-case"/>
+    <text x="469" y="72" font-size="14" text-anchor="middle" class="uml-label"><tspan x="469" dy="0">Browse the gym&apos;s products</tspan></text>
+    <ellipse cx="469" cy="145" rx="156" ry="29" class="uml-case"/>
+    <text x="469" y="149" font-size="14" text-anchor="middle" class="uml-label"><tspan x="469" dy="0">Place and track orders</tspan></text>
+    <ellipse cx="469" cy="222" rx="156" ry="29" class="uml-case"/>
+    <text x="469" y="217.5" font-size="14" text-anchor="middle" class="uml-label"><tspan x="469" dy="0">Pay for memberships, PT packages,</tspan><tspan x="469" dy="17">or orders</tspan></text>
+    <ellipse cx="469" cy="299" rx="156" ry="29" class="uml-case"/>
+    <text x="469" y="303" font-size="14" text-anchor="middle" class="uml-label"><tspan x="469" dy="0">View transaction and refund history</tspan></text>
+  </g>
+  <g transform="translate(16 1102)">
+    <title id="customer-group-3-title">Messaging and AI Assistant</title>
+    <desc id="customer-group-3-description">Member — Message your trainer and view chat history, Ask AI about nutrition and exercise</desc>
+    <rect x="182" y="3" width="574" height="191" class="uml-boundary"/>
+    <text x="469" y="20" font-size="14" text-anchor="middle" class="uml-heading"><tspan x="469" dy="0">Messaging and AI Assistant</tspan></text>
+    <path d="M 102 106.5 L 207.5 106.5 L 313 68" class="uml-association"/>
+    <path d="M 102 106.5 L 207.5 106.5 L 313 145" class="uml-association"/>
+    <circle cx="91" cy="92.5" r="5" class="uml-actor"/>
+    <path d="M 91 97.5 v 17 m -11 -8 h 22 m -11 8 l -8 11 m 8 -11 l 8 11" class="uml-actor"/>
+    <text x="91" y="140.5" font-size="14" text-anchor="middle" class="uml-label"><tspan x="91" dy="0">Member</tspan></text>
+    <ellipse cx="469" cy="68" rx="156" ry="29" class="uml-case"/>
+    <text x="469" y="63.5" font-size="14" text-anchor="middle" class="uml-label"><tspan x="469" dy="0">Message your trainer and view</tspan><tspan x="469" dy="17">chat history</tspan></text>
+    <ellipse cx="469" cy="145" rx="156" ry="29" class="uml-case"/>
+    <text x="469" y="149" font-size="14" text-anchor="middle" class="uml-label"><tspan x="469" dy="0">Ask AI about nutrition and exercise</tspan></text>
+  </g>
+</svg>

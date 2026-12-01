@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="792" height="1237" viewBox="0 0 792 1237" font-family="Arial, sans-serif" fill="#172d3b" role="img" aria-labelledby="diagram-title">
+  <title id="diagram-title">PT — Personal Trainer</title>
+  <style>
+.uml-boundary{fill:none;stroke:#8294a3;stroke-width:1}
+.uml-case{fill:#eef6fa;stroke:#34647b;stroke-width:1.2}
+.uml-association{fill:none;stroke:#526979;stroke-width:1.15}
+.uml-actor{fill:none;stroke:#172d3b;stroke-width:1.5;stroke-linecap:round}
+.uml-heading{font-weight:600}
+.uml-label{font-weight:400}
+  </style>
+  <rect width="792" height="1237" fill="#ffffff"/>
+  <g transform="translate(16 16)">
+    <title id="personal-trainer-group-0-title">Assigned Members and Training Schedules</title>
+    <desc id="personal-trainer-group-0-description">PT — View assigned members and their profiles, Create, reschedule, cancel, and view sessions, Prescribe exercises, sets, and repetitions, Message members and view chat history</desc>
+    <rect x="182" y="3" width="574" height="345" class="uml-boundary"/>
+    <text x="469" y="20" font-size="14" text-anchor="middle" class="uml-heading"><tspan x="469" dy="0">Assigned Members and Training Schedules</tspan></text>
+    <path d="M 102 183.5 L 207.5 183.5 L 313 68" class="uml-association"/>
+    <path d="M 102 183.5 L 207.5 183.5 L 313 145" class="uml-association"/>
+    <path d="M 102 183.5 L 207.5 183.5 L 313 222" class="uml-association"/>
+    <path d="M 102 183.5 L 207.5 183.5 L 313 299" class="uml-association"/>
+    <circle cx="91" cy="169.5" r="5" class="uml-actor"/>
+    <path d="M 91 174.5 v 17 m -11 -8 h 22 m -11 8 l -8 11 m 8 -11 l 8 11" class="uml-actor"/>
+    <text x="91" y="217.5" font-size="14" text-anchor="middle" class="uml-label"><tspan x="91" dy="0">PT</tspan></text>
+    <ellipse cx="469" cy="68" rx="156" ry="29" class="uml-case"/>
+    <text x="469" y="63.5" font-size="14" text-anchor="middle" class="uml-label"><tspan x="469" dy="0">View assigned members and their</tspan><tspan x="469" dy="17">profiles</tspan></text>
+    <ellipse cx="469" cy="145" rx="156" ry="29" class="uml-case"/>
+    <text x="469" y="140.5" font-size="14" text-anchor="middle" class="uml-label"><tspan x="469" dy="0">Create, reschedule, cancel, and</tspan><tspan x="469" dy="17">view sessions</tspan></text>
+    <ellipse cx="469" cy="222" rx="156" ry="29" class="uml-case"/>
+    <text x="469" y="217.5" font-size="14" text-anchor="middle" class="uml-label"><tspan x="469" dy="0">Prescribe exercises, sets, and</tspan><tspan x="469" dy="17">repetitions</tspan></text>
+    <ellipse cx="469" cy="299" rx="156" ry="29" class="uml-case"/>
+    <text x="469" y="294.5" font-size="14" text-anchor="middle" class="uml-label"><tspan x="469" dy="0">Message members and view chat</tspan><tspan x="469" dy="17">history</tspan></text>
+  </g>
+  <g transform="translate(16 378)">
+    <title id="personal-trainer-group-1-title">Nutrition and Body Measurements</title>
+    <desc id="personal-trainer-group-1-description">PT — Create and update meal schedules, Create and apply meal packs, Record measurements and track progress</desc>
+    <rect x="182" y="3" width="574" height="268" class="uml-boundary"/>
+    <text x="469" y="20" font-size="14" text-anchor="middle" class="uml-heading"><tspan x="469" dy="0">Nutrition and Body Measurements</tspan></text>
+    <path d="M 102 145 L 207.5 145 L 313 68" class="uml-association"/>
+    <path d="M 102 145 L 207.5 145 L 313 145" class="uml-association"/>
+    <path d="M 102 145 L 207.5 145 L 313 222" class="uml-association"/>
+    <circle cx="91" cy="131" r="5" class="uml-actor"/>
+    <path d="M 91 136 v 17 m -11 -8 h 22 m -11 8 l -8 11 m 8 -11 l 8 11" class="uml-actor"/>
+    <text x="91" y="179" font-size="14" text-anchor="middle" class="uml-label"><tspan x="91" dy="0">PT</tspan></text>
+    <ellipse cx="469" cy="68" rx="156" ry="29" class="uml-case"/>
+    <text x="469" y="72" font-size="14" text-anchor="middle" class="uml-label"><tspan x="469" dy="0">Create and update meal schedules</tspan></text>
+    <ellipse cx="469" cy="145" rx="156" ry="29" class="uml-case"/>
+    <text x="469" y="149" font-size="14" text-anchor="middle" class="uml-label"><tspan x="469" dy="0">Create and apply meal packs</tspan></text>
+    <ellipse cx="469" cy="222" rx="156" ry="29" class="uml-case"/>
+    <text x="469" y="217.5" font-size="14" text-anchor="middle" class="uml-label"><tspan x="469" dy="0">Record measurements and track</tspan><tspan x="469" dy="17">progress</tspan></text>
+  </g>
+  <g transform="translate(16 663)">
+    <title id="personal-trainer-group-2-title">Work Schedules and Staff Messaging</title>
+    <desc id="personal-trainer-group-2-description">PT — Clock in or out and view work schedule, View pay, deductions, and penalties, Message the Administrator and view chat history</desc>
+    <rect x="182" y="3" width="574" height="268" class="uml-boundary"/>
+    <text x="469" y="20" font-size="14" text-anchor="middle" class="uml-heading"><tspan x="469" dy="0">Work Schedules and Staff Messaging</tspan></text>
+    <path d="M 102 145 L 207.5 145 L 313 68" class="uml-association"/>
+    <path d="M 102 145 L 207.5 145 L 313 145" class="uml-association"/>
+    <path d="M 102 145 L 207.5 145 L 313 222" class="uml-association"/>
+    <circle cx="91" cy="131" r="5" class="uml-actor"/>
+    <path d="M 91 136 v 17 m -11 -8 h 22 m -11 8 l -8 11 m 8 -11 l 8 11" class="uml-actor"/>
+    <text x="91" y="179" font-size="14" text-anchor="middle" class="uml-label"><tspan x="91" dy="0">PT</tspan></text>
+    <ellipse cx="469" cy="68" rx="156" ry="29" class="uml-case"/>
+    <text x="469" y="63.5" font-size="14" text-anchor="middle" class="uml-label"><tspan x="469" dy="0">Clock in or out and view work</tspan><tspan x="469" dy="17">schedule</tspan></text>
+    <ellipse cx="469" cy="145" rx="156" ry="29" class="uml-case"/>
+    <text x="469" y="149" font-size="14" text-anchor="middle" class="uml-label"><tspan x="469" dy="0">View pay, deductions, and penalties</tspan></text>
+    <ellipse cx="469" cy="222" rx="156" ry="29" class="uml-case"/>
+    <text x="469" y="217.5" font-size="14" text-anchor="middle" class="uml-label"><tspan x="469" dy="0">Message the Administrator and view</tspan><tspan x="469" dy="17">chat history</tspan></text>
+  </g>
+  <g transform="translate(16 948)">
+    <title id="personal-trainer-group-3-title">Store and Orders</title>
+    <desc id="personal-trainer-group-3-description">PT — Browse products, Create or list products when authorized, Approve orders when authorized</desc>
+    <rect x="182" y="3" width="574" height="268" class="uml-boundary"/>
+    <text x="469" y="20" font-size="14" text-anchor="middle" class="uml-heading"><tspan x="469" dy="0">Store and Orders</tspan></text>
+    <path d="M 102 145 L 207.5 145 L 313 68" class="uml-association"/>
+    <path d="M 102 145 L 207.5 145 L 313 145" class="uml-association"/>
+    <path d="M 102 145 L 207.5 145 L 313 222" class="uml-association"/>
+    <circle cx="91" cy="131" r="5" class="uml-actor"/>
+    <path d="M 91 136 v 17 m -11 -8 h 22 m -11 8 l -8 11 m 8 -11 l 8 11" class="uml-actor"/>
+    <text x="91" y="179" font-size="14" text-anchor="middle" class="uml-label"><tspan x="91" dy="0">PT</tspan></text>
+    <ellipse cx="469" cy="68" rx="156" ry="29" class="uml-case"/>
+    <text x="469" y="72" font-size="14" text-anchor="middle" class="uml-label"><tspan x="469" dy="0">Browse products</tspan></text>
+    <ellipse cx="469" cy="145" rx="156" ry="29" class="uml-case"/>
+    <text x="469" y="140.5" font-size="14" text-anchor="middle" class="uml-label"><tspan x="469" dy="0">Create or list products when</tspan><tspan x="469" dy="17">authorized</tspan></text>
+    <ellipse cx="469" cy="222" rx="156" ry="29" class="uml-case"/>
+    <text x="469" y="226" font-size="14" text-anchor="middle" class="uml-label"><tspan x="469" dy="0">Approve orders when authorized</tspan></text>
+  </g>
+</svg>

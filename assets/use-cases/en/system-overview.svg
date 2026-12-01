@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="792" height="644" viewBox="0 0 792 644" font-family="Arial, sans-serif" fill="#172d3b" role="img" aria-labelledby="diagram-title">
+  <title id="diagram-title">System Overview</title>
+  <style>
+.uml-boundary{fill:none;stroke:#8294a3;stroke-width:1}
+.uml-case{fill:#eef6fa;stroke:#34647b;stroke-width:1.2}
+.uml-association{fill:none;stroke:#526979;stroke-width:1.15}
+.uml-actor{fill:none;stroke:#172d3b;stroke-width:1.5;stroke-linecap:round}
+.uml-heading{font-weight:600}
+.uml-label{font-weight:400}
+  </style>
+  <rect width="792" height="644" fill="#ffffff"/>
+  <g transform="translate(16 16)">
+    <title id="system-overview-title">Gym Management SaaS Platform</title>
+    <desc id="system-overview-description">Member — View membership, training schedule, and progress, Place and pay for orders. PT — Manage training and nutrition plans, Clock in or out and view work schedule. Employee — Clock in or out and view work schedule. Administrator — Manage gym operations and view reports, View and pay SaaS invoices. Platform Administrator — Manage tenants, SaaS plans, and collections</desc>
+    <rect x="182" y="34" width="396" height="576" class="uml-boundary"/>
+    <text x="380" y="51" font-size="14" text-anchor="middle" class="uml-heading"><tspan x="380" dy="0">Gym Management SaaS Platform</tspan></text>
+    <path d="M 102 137.5 L 163 137.5 L 224 99" class="uml-association"/>
+    <path d="M 102 137.5 L 163 137.5 L 224 176" class="uml-association"/>
+    <circle cx="91" cy="123.5" r="5" class="uml-actor"/>
+    <path d="M 91 128.5 v 17 m -11 -8 h 22 m -11 8 l -8 11 m 8 -11 l 8 11" class="uml-actor"/>
+    <text x="91" y="171.5" font-size="14" text-anchor="middle" class="uml-label"><tspan x="91" dy="0">Member</tspan></text>
+    <path d="M 102 291.5 L 163 291.5 L 224 253" class="uml-association"/>
+    <path d="M 102 291.5 L 163 291.5 L 224 330" class="uml-association"/>
+    <circle cx="91" cy="277.5" r="5" class="uml-actor"/>
+    <path d="M 91 282.5 v 17 m -11 -8 h 22 m -11 8 l -8 11 m 8 -11 l 8 11" class="uml-actor"/>
+    <text x="91" y="325.5" font-size="14" text-anchor="middle" class="uml-label"><tspan x="91" dy="0">PT</tspan></text>
+    <path d="M 658 330 L 597 330 L 536 330" class="uml-association"/>
+    <circle cx="669" cy="316" r="5" class="uml-actor"/>
+    <path d="M 669 321 v 17 m -11 -8 h 22 m -11 8 l -8 11 m 8 -11 l 8 11" class="uml-actor"/>
+    <text x="669" y="364" font-size="14" text-anchor="middle" class="uml-label"><tspan x="669" dy="0">Employee</tspan></text>
+    <path d="M 102 445.5 L 163 445.5 L 224 407" class="uml-association"/>
+    <path d="M 102 445.5 L 163 445.5 L 224 484" class="uml-association"/>
+    <circle cx="91" cy="431.5" r="5" class="uml-actor"/>
+    <path d="M 91 436.5 v 17 m -11 -8 h 22 m -11 8 l -8 11 m 8 -11 l 8 11" class="uml-actor"/>
+    <text x="91" y="479.5" font-size="14" text-anchor="middle" class="uml-label"><tspan x="91" dy="0">Administrator</tspan></text>
+    <path d="M 658 561 L 597 561 L 536 561" class="uml-association"/>
+    <circle cx="669" cy="547" r="5" class="uml-actor"/>
+    <path d="M 669 552 v 17 m -11 -8 h 22 m -11 8 l -8 11 m 8 -11 l 8 11" class="uml-actor"/>
+    <text x="669" y="595" font-size="14" text-anchor="middle" class="uml-label"><tspan x="669" dy="0">Platform Administrator</tspan></text>
+    <ellipse cx="380" cy="99" rx="156" ry="29" class="uml-case"/>
+    <text x="380" y="94.5" font-size="14" text-anchor="middle" class="uml-label"><tspan x="380" dy="0">View membership, training schedule,</tspan><tspan x="380" dy="17">and progress</tspan></text>
+    <ellipse cx="380" cy="176" rx="156" ry="29" class="uml-case"/>
+    <text x="380" y="180" font-size="14" text-anchor="middle" class="uml-label"><tspan x="380" dy="0">Place and pay for orders</tspan></text>
+    <ellipse cx="380" cy="253" rx="156" ry="29" class="uml-case"/>
+    <text x="380" y="257" font-size="14" text-anchor="middle" class="uml-label"><tspan x="380" dy="0">Manage training and nutrition plans</tspan></text>
+    <ellipse cx="380" cy="330" rx="156" ry="29" class="uml-case"/>
+    <text x="380" y="325.5" font-size="14" text-anchor="middle" class="uml-label"><tspan x="380" dy="0">Clock in or out and view work</tspan><tspan x="380" dy="17">schedule</tspan></text>
+    <ellipse cx="380" cy="407" rx="156" ry="29" class="uml-case"/>
+    <text x="380" y="402.5" font-size="14" text-anchor="middle" class="uml-label"><tspan x="380" dy="0">Manage gym operations and view</tspan><tspan x="380" dy="17">reports</tspan></text>
+    <ellipse cx="380" cy="484" rx="156" ry="29" class="uml-case"/>
+    <text x="380" y="488" font-size="14" text-anchor="middle" class="uml-label"><tspan x="380" dy="0">View and pay SaaS invoices</tspan></text>
+    <ellipse cx="380" cy="561" rx="156" ry="29" class="uml-case"/>
+    <text x="380" y="556.5" font-size="14" text-anchor="middle" class="uml-label"><tspan x="380" dy="0">Manage tenants, SaaS plans, and</tspan><tspan x="380" dy="17">collections</tspan></text>
+  </g>
+</svg>

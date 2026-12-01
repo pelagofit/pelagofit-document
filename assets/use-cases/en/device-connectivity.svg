@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="792" height="490" viewBox="0 0 792 490" font-family="Arial, sans-serif" fill="#172d3b" role="img" aria-labelledby="diagram-title">
+  <title id="diagram-title">Device Connectivity and Sync</title>
+  <style>
+.uml-boundary{fill:none;stroke:#8294a3;stroke-width:1}
+.uml-case{fill:#eef6fa;stroke:#34647b;stroke-width:1.2}
+.uml-association{fill:none;stroke:#526979;stroke-width:1.15}
+.uml-actor{fill:none;stroke:#172d3b;stroke-width:1.5;stroke-linecap:round}
+.uml-heading{font-weight:600}
+.uml-label{font-weight:400}
+  </style>
+  <rect width="792" height="490" fill="#ffffff"/>
+  <g transform="translate(16 16)">
+    <title id="device-connectivity-title">Device Connectivity and Sync</title>
+    <desc id="device-connectivity-description">Administrator — Enroll and monitor devices. Authorized user — Verify records or enter data manually. «Device» POS terminal — Sync sales transactions. «Device» Attendance terminal — Sync check-in and check-out times. «Device» Body composition analyzer — Sync body measurements</desc>
+    <rect x="182" y="34" width="396" height="422" class="uml-boundary"/>
+    <text x="380" y="51" font-size="14" text-anchor="middle" class="uml-heading"><tspan x="380" dy="0">Device Connectivity and Sync</tspan></text>
+    <path d="M 102 99 L 163 99 L 224 99" class="uml-association"/>
+    <circle cx="91" cy="85" r="5" class="uml-actor"/>
+    <path d="M 91 90 v 17 m -11 -8 h 22 m -11 8 l -8 11 m 8 -11 l 8 11" class="uml-actor"/>
+    <text x="91" y="133" font-size="14" text-anchor="middle" class="uml-label"><tspan x="91" dy="0">Administrator</tspan></text>
+    <path d="M 102 407 L 163 407 L 224 407" class="uml-association"/>
+    <circle cx="91" cy="393" r="5" class="uml-actor"/>
+    <path d="M 91 398 v 17 m -11 -8 h 22 m -11 8 l -8 11 m 8 -11 l 8 11" class="uml-actor"/>
+    <text x="91" y="441" font-size="14" text-anchor="middle" class="uml-label"><tspan x="91" dy="0">Authorized user</tspan></text>
+    <path d="M 582 176 L 559 176 L 536 176" class="uml-association"/>
+    <rect x="582" y="163.5" width="174" height="25" class="uml-actor"/>
+    <text x="669" y="180" font-size="14" text-anchor="middle" class="uml-label"><tspan x="669" dy="0">«Device» POS terminal</tspan></text>
+    <path d="M 582 253 L 559 253 L 536 253" class="uml-association"/>
+    <rect x="582" y="232" width="174" height="42" class="uml-actor"/>
+    <text x="669" y="248.5" font-size="14" text-anchor="middle" class="uml-label"><tspan x="669" dy="0">«Device» Attendance</tspan><tspan x="669" dy="17">terminal</tspan></text>
+    <path d="M 582 330 L 559 330 L 536 330" class="uml-association"/>
+    <rect x="582" y="309" width="174" height="42" class="uml-actor"/>
+    <text x="669" y="325.5" font-size="14" text-anchor="middle" class="uml-label"><tspan x="669" dy="0">«Device» Body</tspan><tspan x="669" dy="17">composition analyzer</tspan></text>
+    <ellipse cx="380" cy="99" rx="156" ry="29" class="uml-case"/>
+    <text x="380" y="103" font-size="14" text-anchor="middle" class="uml-label"><tspan x="380" dy="0">Enroll and monitor devices</tspan></text>
+    <ellipse cx="380" cy="176" rx="156" ry="29" class="uml-case"/>
+    <text x="380" y="180" font-size="14" text-anchor="middle" class="uml-label"><tspan x="380" dy="0">Sync sales transactions</tspan></text>
+    <ellipse cx="380" cy="253" rx="156" ry="29" class="uml-case"/>
+    <text x="380" y="257" font-size="14" text-anchor="middle" class="uml-label"><tspan x="380" dy="0">Sync check-in and check-out times</tspan></text>
+    <ellipse cx="380" cy="330" rx="156" ry="29" class="uml-case"/>
+    <text x="380" y="334" font-size="14" text-anchor="middle" class="uml-label"><tspan x="380" dy="0">Sync body measurements</tspan></text>
+    <ellipse cx="380" cy="407" rx="156" ry="29" class="uml-case"/>
+    <text x="380" y="402.5" font-size="14" text-anchor="middle" class="uml-label"><tspan x="380" dy="0">Verify records or enter data</tspan><tspan x="380" dy="17">manually</tspan></text>
+  </g>
+</svg>

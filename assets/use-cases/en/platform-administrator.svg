@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="792" height="667" viewBox="0 0 792 667" font-family="Arial, sans-serif" fill="#172d3b" role="img" aria-labelledby="diagram-title">
+  <title id="diagram-title">Platform Administrator</title>
+  <style>
+.uml-boundary{fill:none;stroke:#8294a3;stroke-width:1}
+.uml-case{fill:#eef6fa;stroke:#34647b;stroke-width:1.2}
+.uml-association{fill:none;stroke:#526979;stroke-width:1.15}
+.uml-actor{fill:none;stroke:#172d3b;stroke-width:1.5;stroke-linecap:round}
+.uml-heading{font-weight:600}
+.uml-label{font-weight:400}
+  </style>
+  <rect width="792" height="667" fill="#ffffff"/>
+  <g transform="translate(16 16)">
+    <title id="platform-administrator-group-0-title">Tenants and SaaS Plans</title>
+    <desc id="platform-administrator-group-0-description">Platform Administrator — Provision tenants and assign their Administrator, Update tenant details and status, Create, update, or retire SaaS plans, Assign or change a tenant&apos;s plan</desc>
+    <rect x="182" y="3" width="574" height="345" class="uml-boundary"/>
+    <text x="469" y="20" font-size="14" text-anchor="middle" class="uml-heading"><tspan x="469" dy="0">Tenants and SaaS Plans</tspan></text>
+    <path d="M 102 183.5 L 207.5 183.5 L 313 68" class="uml-association"/>
+    <path d="M 102 183.5 L 207.5 183.5 L 313 145" class="uml-association"/>
+    <path d="M 102 183.5 L 207.5 183.5 L 313 222" class="uml-association"/>
+    <path d="M 102 183.5 L 207.5 183.5 L 313 299" class="uml-association"/>
+    <circle cx="91" cy="169.5" r="5" class="uml-actor"/>
+    <path d="M 91 174.5 v 17 m -11 -8 h 22 m -11 8 l -8 11 m 8 -11 l 8 11" class="uml-actor"/>
+    <text x="91" y="217.5" font-size="14" text-anchor="middle" class="uml-label"><tspan x="91" dy="0">Platform Administrator</tspan></text>
+    <ellipse cx="469" cy="68" rx="156" ry="29" class="uml-case"/>
+    <text x="469" y="63.5" font-size="14" text-anchor="middle" class="uml-label"><tspan x="469" dy="0">Provision tenants and assign their</tspan><tspan x="469" dy="17">Administrator</tspan></text>
+    <ellipse cx="469" cy="145" rx="156" ry="29" class="uml-case"/>
+    <text x="469" y="149" font-size="14" text-anchor="middle" class="uml-label"><tspan x="469" dy="0">Update tenant details and status</tspan></text>
+    <ellipse cx="469" cy="222" rx="156" ry="29" class="uml-case"/>
+    <text x="469" y="217.5" font-size="14" text-anchor="middle" class="uml-label"><tspan x="469" dy="0">Create, update, or retire SaaS</tspan><tspan x="469" dy="17">plans</tspan></text>
+    <ellipse cx="469" cy="299" rx="156" ry="29" class="uml-case"/>
+    <text x="469" y="303" font-size="14" text-anchor="middle" class="uml-label"><tspan x="469" dy="0">Assign or change a tenant&apos;s plan</tspan></text>
+  </g>
+  <g transform="translate(16 378)">
+    <title id="platform-administrator-group-1-title">Invoices, Collections, and Receivables</title>
+    <desc id="platform-administrator-group-1-description">Platform Administrator — View and issue invoices per billing period, Track subscriptions, collections, and balances due, Refund SaaS fees and resolve reconciliation discrepancies</desc>
+    <rect x="182" y="3" width="574" height="268" class="uml-boundary"/>
+    <text x="469" y="20" font-size="14" text-anchor="middle" class="uml-heading"><tspan x="469" dy="0">Invoices, Collections, and Receivables</tspan></text>
+    <path d="M 102 145 L 207.5 145 L 313 68" class="uml-association"/>
+    <path d="M 102 145 L 207.5 145 L 313 145" class="uml-association"/>
+    <path d="M 102 145 L 207.5 145 L 313 222" class="uml-association"/>
+    <circle cx="91" cy="131" r="5" class="uml-actor"/>
+    <path d="M 91 136 v 17 m -11 -8 h 22 m -11 8 l -8 11 m 8 -11 l 8 11" class="uml-actor"/>
+    <text x="91" y="179" font-size="14" text-anchor="middle" class="uml-label"><tspan x="91" dy="0">Platform Administrator</tspan></text>
+    <ellipse cx="469" cy="68" rx="156" ry="29" class="uml-case"/>
+    <text x="469" y="63.5" font-size="14" text-anchor="middle" class="uml-label"><tspan x="469" dy="0">View and issue invoices per billing</tspan><tspan x="469" dy="17">period</tspan></text>
+    <ellipse cx="469" cy="145" rx="156" ry="29" class="uml-case"/>
+    <text x="469" y="140.5" font-size="14" text-anchor="middle" class="uml-label"><tspan x="469" dy="0">Track subscriptions, collections,</tspan><tspan x="469" dy="17">and balances due</tspan></text>
+    <ellipse cx="469" cy="222" rx="156" ry="29" class="uml-case"/>
+    <text x="469" y="217.5" font-size="14" text-anchor="middle" class="uml-label"><tspan x="469" dy="0">Refund SaaS fees and resolve</tspan><tspan x="469" dy="17">reconciliation discrepancies</tspan></text>
+  </g>
+</svg>

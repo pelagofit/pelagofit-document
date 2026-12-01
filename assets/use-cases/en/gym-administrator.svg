@@ -1,0 +1,96 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="792" height="1468" viewBox="0 0 792 1468" font-family="Arial, sans-serif" fill="#172d3b" role="img" aria-labelledby="diagram-title">
+  <title id="diagram-title">Administrator — Gym Administrator</title>
+  <style>
+.uml-boundary{fill:none;stroke:#8294a3;stroke-width:1}
+.uml-case{fill:#eef6fa;stroke:#34647b;stroke-width:1.2}
+.uml-association{fill:none;stroke:#526979;stroke-width:1.15}
+.uml-actor{fill:none;stroke:#172d3b;stroke-width:1.5;stroke-linecap:round}
+.uml-heading{font-weight:600}
+.uml-label{font-weight:400}
+  </style>
+  <rect width="792" height="1468" fill="#ffffff"/>
+  <g transform="translate(16 16)">
+    <title id="gym-administrator-group-0-title">Gym Staff and Accounts</title>
+    <desc id="gym-administrator-group-0-description">Administrator — Create and manage trainer and employee accounts, Grant or revoke employee permissions, View training schedules and attendance records, Review trainer and employee performance, Message staff and view chat history</desc>
+    <rect x="182" y="3" width="574" height="422" class="uml-boundary"/>
+    <text x="469" y="20" font-size="14" text-anchor="middle" class="uml-heading"><tspan x="469" dy="0">Gym Staff and Accounts</tspan></text>
+    <path d="M 102 222 L 207.5 222 L 313 68" class="uml-association"/>
+    <path d="M 102 222 L 207.5 222 L 313 145" class="uml-association"/>
+    <path d="M 102 222 L 207.5 222 L 313 222" class="uml-association"/>
+    <path d="M 102 222 L 207.5 222 L 313 299" class="uml-association"/>
+    <path d="M 102 222 L 207.5 222 L 313 376" class="uml-association"/>
+    <circle cx="91" cy="208" r="5" class="uml-actor"/>
+    <path d="M 91 213 v 17 m -11 -8 h 22 m -11 8 l -8 11 m 8 -11 l 8 11" class="uml-actor"/>
+    <text x="91" y="256" font-size="14" text-anchor="middle" class="uml-label"><tspan x="91" dy="0">Administrator</tspan></text>
+    <ellipse cx="469" cy="68" rx="156" ry="29" class="uml-case"/>
+    <text x="469" y="63.5" font-size="14" text-anchor="middle" class="uml-label"><tspan x="469" dy="0">Create and manage trainer and</tspan><tspan x="469" dy="17">employee accounts</tspan></text>
+    <ellipse cx="469" cy="145" rx="156" ry="29" class="uml-case"/>
+    <text x="469" y="140.5" font-size="14" text-anchor="middle" class="uml-label"><tspan x="469" dy="0">Grant or revoke employee</tspan><tspan x="469" dy="17">permissions</tspan></text>
+    <ellipse cx="469" cy="222" rx="156" ry="29" class="uml-case"/>
+    <text x="469" y="217.5" font-size="14" text-anchor="middle" class="uml-label"><tspan x="469" dy="0">View training schedules and</tspan><tspan x="469" dy="17">attendance records</tspan></text>
+    <ellipse cx="469" cy="299" rx="156" ry="29" class="uml-case"/>
+    <text x="469" y="294.5" font-size="14" text-anchor="middle" class="uml-label"><tspan x="469" dy="0">Review trainer and employee</tspan><tspan x="469" dy="17">performance</tspan></text>
+    <ellipse cx="469" cy="376" rx="156" ry="29" class="uml-case"/>
+    <text x="469" y="380" font-size="14" text-anchor="middle" class="uml-label"><tspan x="469" dy="0">Message staff and view chat history</tspan></text>
+  </g>
+  <g transform="translate(16 455)">
+    <title id="gym-administrator-group-1-title">Members and Membership Plans</title>
+    <desc id="gym-administrator-group-1-description">Administrator — Create and manage member profiles, Set plan prices and conditions, and assign plans, Confirm registrations and process renewals, View registration, renewal, and expiration history</desc>
+    <rect x="182" y="3" width="574" height="345" class="uml-boundary"/>
+    <text x="469" y="20" font-size="14" text-anchor="middle" class="uml-heading"><tspan x="469" dy="0">Members and Membership Plans</tspan></text>
+    <path d="M 102 183.5 L 207.5 183.5 L 313 68" class="uml-association"/>
+    <path d="M 102 183.5 L 207.5 183.5 L 313 145" class="uml-association"/>
+    <path d="M 102 183.5 L 207.5 183.5 L 313 222" class="uml-association"/>
+    <path d="M 102 183.5 L 207.5 183.5 L 313 299" class="uml-association"/>
+    <circle cx="91" cy="169.5" r="5" class="uml-actor"/>
+    <path d="M 91 174.5 v 17 m -11 -8 h 22 m -11 8 l -8 11 m 8 -11 l 8 11" class="uml-actor"/>
+    <text x="91" y="217.5" font-size="14" text-anchor="middle" class="uml-label"><tspan x="91" dy="0">Administrator</tspan></text>
+    <ellipse cx="469" cy="68" rx="156" ry="29" class="uml-case"/>
+    <text x="469" y="72" font-size="14" text-anchor="middle" class="uml-label"><tspan x="469" dy="0">Create and manage member profiles</tspan></text>
+    <ellipse cx="469" cy="145" rx="156" ry="29" class="uml-case"/>
+    <text x="469" y="140.5" font-size="14" text-anchor="middle" class="uml-label"><tspan x="469" dy="0">Set plan prices and conditions, and</tspan><tspan x="469" dy="17">assign plans</tspan></text>
+    <ellipse cx="469" cy="222" rx="156" ry="29" class="uml-case"/>
+    <text x="469" y="217.5" font-size="14" text-anchor="middle" class="uml-label"><tspan x="469" dy="0">Confirm registrations and process</tspan><tspan x="469" dy="17">renewals</tspan></text>
+    <ellipse cx="469" cy="299" rx="156" ry="29" class="uml-case"/>
+    <text x="469" y="294.5" font-size="14" text-anchor="middle" class="uml-label"><tspan x="469" dy="0">View registration, renewal, and</tspan><tspan x="469" dy="17">expiration history</tspan></text>
+  </g>
+  <g transform="translate(16 817)">
+    <title id="gym-administrator-group-2-title">Store, Transactions, and Reporting</title>
+    <desc id="gym-administrator-group-2-description">Administrator — Create, update, publish, or discontinue products, Approve or reject orders, View transaction and order processing history, Refund and reconcile gym payments, View revenue, income and expense reports, and charts</desc>
+    <rect x="182" y="3" width="574" height="422" class="uml-boundary"/>
+    <text x="469" y="20" font-size="14" text-anchor="middle" class="uml-heading"><tspan x="469" dy="0">Store, Transactions, and Reporting</tspan></text>
+    <path d="M 102 222 L 207.5 222 L 313 68" class="uml-association"/>
+    <path d="M 102 222 L 207.5 222 L 313 145" class="uml-association"/>
+    <path d="M 102 222 L 207.5 222 L 313 222" class="uml-association"/>
+    <path d="M 102 222 L 207.5 222 L 313 299" class="uml-association"/>
+    <path d="M 102 222 L 207.5 222 L 313 376" class="uml-association"/>
+    <circle cx="91" cy="208" r="5" class="uml-actor"/>
+    <path d="M 91 213 v 17 m -11 -8 h 22 m -11 8 l -8 11 m 8 -11 l 8 11" class="uml-actor"/>
+    <text x="91" y="256" font-size="14" text-anchor="middle" class="uml-label"><tspan x="91" dy="0">Administrator</tspan></text>
+    <ellipse cx="469" cy="68" rx="156" ry="29" class="uml-case"/>
+    <text x="469" y="63.5" font-size="14" text-anchor="middle" class="uml-label"><tspan x="469" dy="0">Create, update, publish, or</tspan><tspan x="469" dy="17">discontinue products</tspan></text>
+    <ellipse cx="469" cy="145" rx="156" ry="29" class="uml-case"/>
+    <text x="469" y="149" font-size="14" text-anchor="middle" class="uml-label"><tspan x="469" dy="0">Approve or reject orders</tspan></text>
+    <ellipse cx="469" cy="222" rx="156" ry="29" class="uml-case"/>
+    <text x="469" y="217.5" font-size="14" text-anchor="middle" class="uml-label"><tspan x="469" dy="0">View transaction and order</tspan><tspan x="469" dy="17">processing history</tspan></text>
+    <ellipse cx="469" cy="299" rx="156" ry="29" class="uml-case"/>
+    <text x="469" y="303" font-size="14" text-anchor="middle" class="uml-label"><tspan x="469" dy="0">Refund and reconcile gym payments</tspan></text>
+    <ellipse cx="469" cy="376" rx="156" ry="29" class="uml-case"/>
+    <text x="469" y="371.5" font-size="14" text-anchor="middle" class="uml-label"><tspan x="469" dy="0">View revenue, income and expense</tspan><tspan x="469" dy="17">reports, and charts</tspan></text>
+  </g>
+  <g transform="translate(16 1256)">
+    <title id="gym-administrator-group-3-title">Gym Devices and Subscription</title>
+    <desc id="gym-administrator-group-3-description">Administrator — Enroll, monitor, and disconnect devices, View, download, and pay SaaS invoices</desc>
+    <rect x="182" y="3" width="574" height="191" class="uml-boundary"/>
+    <text x="469" y="20" font-size="14" text-anchor="middle" class="uml-heading"><tspan x="469" dy="0">Gym Devices and Subscription</tspan></text>
+    <path d="M 102 106.5 L 207.5 106.5 L 313 68" class="uml-association"/>
+    <path d="M 102 106.5 L 207.5 106.5 L 313 145" class="uml-association"/>
+    <circle cx="91" cy="92.5" r="5" class="uml-actor"/>
+    <path d="M 91 97.5 v 17 m -11 -8 h 22 m -11 8 l -8 11 m 8 -11 l 8 11" class="uml-actor"/>
+    <text x="91" y="140.5" font-size="14" text-anchor="middle" class="uml-label"><tspan x="91" dy="0">Administrator</tspan></text>
+    <ellipse cx="469" cy="68" rx="156" ry="29" class="uml-case"/>
+    <text x="469" y="63.5" font-size="14" text-anchor="middle" class="uml-label"><tspan x="469" dy="0">Enroll, monitor, and disconnect</tspan><tspan x="469" dy="17">devices</tspan></text>
+    <ellipse cx="469" cy="145" rx="156" ry="29" class="uml-case"/>
+    <text x="469" y="140.5" font-size="14" text-anchor="middle" class="uml-label"><tspan x="469" dy="0">View, download, and pay SaaS</tspan><tspan x="469" dy="17">invoices</tspan></text>
+  </g>
+</svg>

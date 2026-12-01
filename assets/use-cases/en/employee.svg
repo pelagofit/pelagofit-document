@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="792" height="798" viewBox="0 0 792 798" font-family="Arial, sans-serif" fill="#172d3b" role="img" aria-labelledby="diagram-title">
+  <title id="diagram-title">Employee — Gym Staff</title>
+  <style>
+.uml-boundary{fill:none;stroke:#8294a3;stroke-width:1}
+.uml-case{fill:#eef6fa;stroke:#34647b;stroke-width:1.2}
+.uml-association{fill:none;stroke:#526979;stroke-width:1.15}
+.uml-actor{fill:none;stroke:#172d3b;stroke-width:1.5;stroke-linecap:round}
+.uml-heading{font-weight:600}
+.uml-label{font-weight:400}
+  </style>
+  <rect width="792" height="798" fill="#ffffff"/>
+  <g transform="translate(16 16)">
+    <title id="employee-group-0-title">Member Support</title>
+    <desc id="employee-group-0-description">Employee — View member profiles, plans, and validity periods, Update body measurements</desc>
+    <rect x="182" y="3" width="574" height="191" class="uml-boundary"/>
+    <text x="469" y="20" font-size="14" text-anchor="middle" class="uml-heading"><tspan x="469" dy="0">Member Support</tspan></text>
+    <path d="M 102 106.5 L 207.5 106.5 L 313 68" class="uml-association"/>
+    <path d="M 102 106.5 L 207.5 106.5 L 313 145" class="uml-association"/>
+    <circle cx="91" cy="92.5" r="5" class="uml-actor"/>
+    <path d="M 91 97.5 v 17 m -11 -8 h 22 m -11 8 l -8 11 m 8 -11 l 8 11" class="uml-actor"/>
+    <text x="91" y="140.5" font-size="14" text-anchor="middle" class="uml-label"><tspan x="91" dy="0">Employee</tspan></text>
+    <ellipse cx="469" cy="68" rx="156" ry="29" class="uml-case"/>
+    <text x="469" y="63.5" font-size="14" text-anchor="middle" class="uml-label"><tspan x="469" dy="0">View member profiles, plans, and</tspan><tspan x="469" dy="17">validity periods</tspan></text>
+    <ellipse cx="469" cy="145" rx="156" ry="29" class="uml-case"/>
+    <text x="469" y="149" font-size="14" text-anchor="middle" class="uml-label"><tspan x="469" dy="0">Update body measurements</tspan></text>
+  </g>
+  <g transform="translate(16 224)">
+    <title id="employee-group-1-title">Work Schedules and Staff Messaging</title>
+    <desc id="employee-group-1-description">Employee — Clock in or out and view work schedule, View pay, deductions, and penalties, Message the Administrator and view chat history</desc>
+    <rect x="182" y="3" width="574" height="268" class="uml-boundary"/>
+    <text x="469" y="20" font-size="14" text-anchor="middle" class="uml-heading"><tspan x="469" dy="0">Work Schedules and Staff Messaging</tspan></text>
+    <path d="M 102 145 L 207.5 145 L 313 68" class="uml-association"/>
+    <path d="M 102 145 L 207.5 145 L 313 145" class="uml-association"/>
+    <path d="M 102 145 L 207.5 145 L 313 222" class="uml-association"/>
+    <circle cx="91" cy="131" r="5" class="uml-actor"/>
+    <path d="M 91 136 v 17 m -11 -8 h 22 m -11 8 l -8 11 m 8 -11 l 8 11" class="uml-actor"/>
+    <text x="91" y="179" font-size="14" text-anchor="middle" class="uml-label"><tspan x="91" dy="0">Employee</tspan></text>
+    <ellipse cx="469" cy="68" rx="156" ry="29" class="uml-case"/>
+    <text x="469" y="63.5" font-size="14" text-anchor="middle" class="uml-label"><tspan x="469" dy="0">Clock in or out and view work</tspan><tspan x="469" dy="17">schedule</tspan></text>
+    <ellipse cx="469" cy="145" rx="156" ry="29" class="uml-case"/>
+    <text x="469" y="149" font-size="14" text-anchor="middle" class="uml-label"><tspan x="469" dy="0">View pay, deductions, and penalties</tspan></text>
+    <ellipse cx="469" cy="222" rx="156" ry="29" class="uml-case"/>
+    <text x="469" y="217.5" font-size="14" text-anchor="middle" class="uml-label"><tspan x="469" dy="0">Message the Administrator and view</tspan><tspan x="469" dy="17">chat history</tspan></text>
+  </g>
+  <g transform="translate(16 509)">
+    <title id="employee-group-2-title">Store and Orders</title>
+    <desc id="employee-group-2-description">Employee — Browse products, List products when authorized, Approve orders when authorized</desc>
+    <rect x="182" y="3" width="574" height="268" class="uml-boundary"/>
+    <text x="469" y="20" font-size="14" text-anchor="middle" class="uml-heading"><tspan x="469" dy="0">Store and Orders</tspan></text>
+    <path d="M 102 145 L 207.5 145 L 313 68" class="uml-association"/>
+    <path d="M 102 145 L 207.5 145 L 313 145" class="uml-association"/>
+    <path d="M 102 145 L 207.5 145 L 313 222" class="uml-association"/>
+    <circle cx="91" cy="131" r="5" class="uml-actor"/>
+    <path d="M 91 136 v 17 m -11 -8 h 22 m -11 8 l -8 11 m 8 -11 l 8 11" class="uml-actor"/>
+    <text x="91" y="179" font-size="14" text-anchor="middle" class="uml-label"><tspan x="91" dy="0">Employee</tspan></text>
+    <ellipse cx="469" cy="68" rx="156" ry="29" class="uml-case"/>
+    <text x="469" y="72" font-size="14" text-anchor="middle" class="uml-label"><tspan x="469" dy="0">Browse products</tspan></text>
+    <ellipse cx="469" cy="145" rx="156" ry="29" class="uml-case"/>
+    <text x="469" y="149" font-size="14" text-anchor="middle" class="uml-label"><tspan x="469" dy="0">List products when authorized</tspan></text>
+    <ellipse cx="469" cy="222" rx="156" ry="29" class="uml-case"/>
+    <text x="469" y="226" font-size="14" text-anchor="middle" class="uml-label"><tspan x="469" dy="0">Approve orders when authorized</tspan></text>
+  </g>
+</svg>
