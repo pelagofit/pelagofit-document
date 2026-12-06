@@ -11,7 +11,7 @@
   <rect width="792" height="490" fill="#ffffff"/>
   <g transform="translate(16 16)">
     <title id="device-connectivity-title">Device Connectivity and Sync</title>
-    <desc id="device-connectivity-description">Administrator — Enroll and monitor devices. Authorized user — Verify records or enter data manually. «Device» POS terminal — Sync sales transactions. «Device» Attendance terminal — Sync check-in and check-out times. «Device» Body composition analyzer — Sync body measurements</desc>
+    <desc id="device-connectivity-description">Administrator — Enroll and monitor devices. Authorized user — Verify records or enter data manually. «Device» POS terminal — Sync sales transactions. «Device» Access control device — Sync check-in and check-out times. «Device» Body composition analyzer — Sync body measurements</desc>
     <rect x="182" y="34" width="396" height="422" class="uml-boundary"/>
     <text x="380" y="51" font-size="14" text-anchor="middle" class="uml-heading"><tspan x="380" dy="0">Device Connectivity and Sync</tspan></text>
     <path d="M 102 99 L 163 99 L 224 99" class="uml-association"/>
@@ -27,7 +27,7 @@
     <text x="669" y="180" font-size="14" text-anchor="middle" class="uml-label"><tspan x="669" dy="0">«Device» POS terminal</tspan></text>
     <path d="M 582 253 L 559 253 L 536 253" class="uml-association"/>
     <rect x="582" y="232" width="174" height="42" class="uml-actor"/>
-    <text x="669" y="248.5" font-size="14" text-anchor="middle" class="uml-label"><tspan x="669" dy="0">«Device» Attendance</tspan><tspan x="669" dy="17">terminal</tspan></text>
+    <text x="669" y="248.5" font-size="14" text-anchor="middle" class="uml-label"><tspan x="669" dy="0">«Device» Access</tspan><tspan x="669" dy="17">control device</tspan></text>
     <path d="M 582 330 L 559 330 L 536 330" class="uml-association"/>
     <rect x="582" y="309" width="174" height="42" class="uml-actor"/>
     <text x="669" y="325.5" font-size="14" text-anchor="middle" class="uml-label"><tspan x="669" dy="0">«Device» Body</tspan><tspan x="669" dy="17">composition analyzer</tspan></text>

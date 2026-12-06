@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="792" height="490" viewBox="0 0 792 490" font-family="Arial, sans-serif" fill="#172d3b" role="img" aria-labelledby="diagram-title">
-  <title id="diagram-title">Online Payments</title>
+  <title id="diagram-title">Payments</title>
   <style>
 .uml-boundary{fill:none;stroke:#8294a3;stroke-width:1}
 .uml-case{fill:#eef6fa;stroke:#34647b;stroke-width:1.2}
@@ -10,10 +10,10 @@
   </style>
   <rect width="792" height="490" fill="#ffffff"/>
   <g transform="translate(16 16)">
-    <title id="online-payments-title">Online Payments</title>
-    <desc id="online-payments-description">Member — Pay for a membership, PT package, or approved order. Administrator — Pay SaaS subscription fees, Refund and reconcile gym transactions. Platform Administrator — Refund and reconcile SaaS transactions. «External system» Payment gateway — Confirm the payment gateway result, Refund and reconcile gym transactions, Refund and reconcile SaaS transactions</desc>
+    <title id="online-payments-title">Payments</title>
+    <desc id="online-payments-description">Member — Pay for a membership or PT package using VNPay, MoMo, bank transfer, QR, or compatible POS. Pay for products by QR or cash and pay for membership registrations or renewals in cash at the counter. The system issues a paid sales receipt after verification. Administrator — Pay SaaS fees by bank transfer or VietQR, Reconcile gym transactions. Platform Administrator — Reconcile SaaS transactions. «External system» Payment sources — Confirm payment results, Reconcile gym transactions, Reconcile SaaS transactions</desc>
     <rect x="182" y="34" width="396" height="422" class="uml-boundary"/>
-    <text x="380" y="51" font-size="14" text-anchor="middle" class="uml-heading"><tspan x="380" dy="0">Online Payments</tspan></text>
+    <text x="380" y="51" font-size="14" text-anchor="middle" class="uml-heading"><tspan x="380" dy="0">Payments</tspan></text>
     <path d="M 102 99 L 163 99 L 224 99" class="uml-association"/>
     <circle cx="91" cy="85" r="5" class="uml-actor"/>
     <path d="M 91 90 v 17 m -11 -8 h 22 m -11 8 l -8 11 m 8 -11 l 8 11" class="uml-actor"/>
@@ -31,20 +31,20 @@
     <path d="M 582 330 L 559 330 L 536 330" class="uml-association"/>
     <path d="M 582 330 L 559 330 L 536 407" class="uml-association"/>
     <rect x="582" y="309" width="174" height="42" class="uml-actor"/>
-    <text x="669" y="325.5" font-size="14" text-anchor="middle" class="uml-label"><tspan x="669" dy="0">«External system»</tspan><tspan x="669" dy="17">Payment gateway</tspan></text>
+    <text x="669" y="325.5" font-size="14" text-anchor="middle" class="uml-label"><tspan x="669" dy="0">«External system»</tspan><tspan x="669" dy="17">Payment sources</tspan></text>
     <path d="M 536 99 H 571 V 239 H 516.6175389982928" class="uml-association" stroke-dasharray="4 3"/>
     <path d="M 536 176 H 564 V 239 H 516.6175389982928" class="uml-association" stroke-dasharray="4 3"/>
     <path d="M 522.6175389982928 235 L 516.6175389982928 239 l 6 4" class="uml-association"/>
     <text x="380" y="220" font-size="14" text-anchor="middle" class="uml-label"><tspan x="380" dy="0">«include»</tspan></text>
     <ellipse cx="380" cy="99" rx="156" ry="29" class="uml-case"/>
-    <text x="380" y="94.5" font-size="14" text-anchor="middle" class="uml-label"><tspan x="380" dy="0">Pay for a membership, PT package,</tspan><tspan x="380" dy="17">or approved order</tspan></text>
+    <text x="380" y="94.5" font-size="14" text-anchor="middle" class="uml-label"><tspan x="380" dy="0">Pay for memberships or PT packages</tspan><tspan x="380" dy="17">Pay for products by QR at the counter</tspan></text>
     <ellipse cx="380" cy="176" rx="156" ry="29" class="uml-case"/>
-    <text x="380" y="180" font-size="14" text-anchor="middle" class="uml-label"><tspan x="380" dy="0">Pay SaaS subscription fees</tspan></text>
+    <text x="380" y="171.5" font-size="14" text-anchor="middle" class="uml-label"><tspan x="380" dy="0">Pay SaaS fees by bank transfer</tspan><tspan x="380" dy="17">or VietQR</tspan></text>
     <ellipse cx="380" cy="253" rx="156" ry="29" class="uml-case"/>
-    <text x="380" y="257" font-size="14" text-anchor="middle" class="uml-label"><tspan x="380" dy="0">Confirm the payment gateway result</tspan></text>
+    <text x="380" y="257" font-size="14" text-anchor="middle" class="uml-label"><tspan x="380" dy="0">Confirm payment results</tspan></text>
     <ellipse cx="380" cy="330" rx="156" ry="29" class="uml-case"/>
-    <text x="380" y="325.5" font-size="14" text-anchor="middle" class="uml-label"><tspan x="380" dy="0">Refund and reconcile gym</tspan><tspan x="380" dy="17">transactions</tspan></text>
+    <text x="380" y="325.5" font-size="14" text-anchor="middle" class="uml-label"><tspan x="380" dy="0">Reconcile gym</tspan><tspan x="380" dy="17">transactions</tspan></text>
     <ellipse cx="380" cy="407" rx="156" ry="29" class="uml-case"/>
-    <text x="380" y="402.5" font-size="14" text-anchor="middle" class="uml-label"><tspan x="380" dy="0">Refund and reconcile SaaS</tspan><tspan x="380" dy="17">transactions</tspan></text>
+    <text x="380" y="402.5" font-size="14" text-anchor="middle" class="uml-label"><tspan x="380" dy="0">Reconcile SaaS</tspan><tspan x="380" dy="17">transactions</tspan></text>
   </g>
 </svg>

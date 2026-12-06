@@ -11,7 +11,7 @@
   <rect width="792" height="667" fill="#ffffff"/>
   <g transform="translate(16 16)">
     <title id="platform-administrator-group-0-title">Tenants and SaaS Plans</title>
-    <desc id="platform-administrator-group-0-description">Platform Administrator — Provision tenants and assign their Administrator, Update tenant details and status, Create, update, or retire SaaS plans, Assign or change a tenant&apos;s plan</desc>
+    <desc id="platform-administrator-group-0-description">Platform Administrator — Verify bank transfers and manually create tenants and their initial Administrators, Update tenant details and status, Create, update, or retire SaaS plans, Assign or change a tenant&apos;s plan</desc>
     <rect x="182" y="3" width="574" height="345" class="uml-boundary"/>
     <text x="469" y="20" font-size="14" text-anchor="middle" class="uml-heading"><tspan x="469" dy="0">Tenants and SaaS Plans</tspan></text>
     <path d="M 102 183.5 L 207.5 183.5 L 313 68" class="uml-association"/>
@@ -22,7 +22,7 @@
     <path d="M 91 174.5 v 17 m -11 -8 h 22 m -11 8 l -8 11 m 8 -11 l 8 11" class="uml-actor"/>
     <text x="91" y="217.5" font-size="14" text-anchor="middle" class="uml-label"><tspan x="91" dy="0">Platform Administrator</tspan></text>
     <ellipse cx="469" cy="68" rx="156" ry="29" class="uml-case"/>
-    <text x="469" y="63.5" font-size="14" text-anchor="middle" class="uml-label"><tspan x="469" dy="0">Provision tenants and assign their</tspan><tspan x="469" dy="17">Administrator</tspan></text>
+    <text x="469" y="63.5" font-size="14" text-anchor="middle" class="uml-label"><tspan x="469" dy="0">Verify bank transfer and create</tspan><tspan x="469" dy="17">tenant and Administrator</tspan></text>
     <ellipse cx="469" cy="145" rx="156" ry="29" class="uml-case"/>
     <text x="469" y="149" font-size="14" text-anchor="middle" class="uml-label"><tspan x="469" dy="0">Update tenant details and status</tspan></text>
     <ellipse cx="469" cy="222" rx="156" ry="29" class="uml-case"/>
@@ -32,7 +32,7 @@
   </g>
   <g transform="translate(16 378)">
     <title id="platform-administrator-group-1-title">Invoices, Collections, and Receivables</title>
-    <desc id="platform-administrator-group-1-description">Platform Administrator — View and issue invoices per billing period, Track subscriptions, collections, and balances due, Refund SaaS fees and resolve reconciliation discrepancies</desc>
+    <desc id="platform-administrator-group-1-description">Platform Administrator — View and issue annual SaaS invoices, Track subscriptions, collections, and balances due, Resolve SaaS payment discrepancies</desc>
     <rect x="182" y="3" width="574" height="268" class="uml-boundary"/>
     <text x="469" y="20" font-size="14" text-anchor="middle" class="uml-heading"><tspan x="469" dy="0">Invoices, Collections, and Receivables</tspan></text>
     <path d="M 102 145 L 207.5 145 L 313 68" class="uml-association"/>
@@ -42,10 +42,10 @@
     <path d="M 91 136 v 17 m -11 -8 h 22 m -11 8 l -8 11 m 8 -11 l 8 11" class="uml-actor"/>
     <text x="91" y="179" font-size="14" text-anchor="middle" class="uml-label"><tspan x="91" dy="0">Platform Administrator</tspan></text>
     <ellipse cx="469" cy="68" rx="156" ry="29" class="uml-case"/>
-    <text x="469" y="63.5" font-size="14" text-anchor="middle" class="uml-label"><tspan x="469" dy="0">View and issue invoices per billing</tspan><tspan x="469" dy="17">period</tspan></text>
+    <text x="469" y="63.5" font-size="14" text-anchor="middle" class="uml-label"><tspan x="469" dy="0">View and issue annual</tspan><tspan x="469" dy="17">SaaS invoices</tspan></text>
     <ellipse cx="469" cy="145" rx="156" ry="29" class="uml-case"/>
     <text x="469" y="140.5" font-size="14" text-anchor="middle" class="uml-label"><tspan x="469" dy="0">Track subscriptions, collections,</tspan><tspan x="469" dy="17">and balances due</tspan></text>
     <ellipse cx="469" cy="222" rx="156" ry="29" class="uml-case"/>
-    <text x="469" y="217.5" font-size="14" text-anchor="middle" class="uml-label"><tspan x="469" dy="0">Refund SaaS fees and resolve</tspan><tspan x="469" dy="17">reconciliation discrepancies</tspan></text>
+    <text x="469" y="217.5" font-size="14" text-anchor="middle" class="uml-label"><tspan x="469" dy="0">Resolve SaaS payment</tspan><tspan x="469" dy="17">discrepancies</tspan></text>
   </g>
 </svg>

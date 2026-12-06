@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="792" height="1237" viewBox="0 0 792 1237" font-family="Arial, sans-serif" fill="#172d3b" role="img" aria-labelledby="diagram-title">
+<svg xmlns="http://www.w3.org/2000/svg" width="792" height="1314" viewBox="0 0 792 1314" font-family="Arial, sans-serif" fill="#172d3b" role="img" aria-labelledby="diagram-title">
   <title id="diagram-title">PT — Personal Trainer</title>
   <style>
 .uml-boundary{fill:none;stroke:#8294a3;stroke-width:1}
@@ -32,12 +32,13 @@
   </g>
   <g transform="translate(16 378)">
     <title id="personal-trainer-group-1-title">Nutrition and Body Measurements</title>
-    <desc id="personal-trainer-group-1-description">PT — Create and update meal schedules, Create and apply meal packs, Record measurements and track progress</desc>
-    <rect x="182" y="3" width="574" height="268" class="uml-boundary"/>
+    <desc id="personal-trainer-group-1-description">PT — Create and update meal schedules, Create and apply meal packs, Record measurements and track progress, Edit member-created meal packs and notify members</desc>
+    <rect x="182" y="3" width="574" height="345" class="uml-boundary"/>
     <text x="469" y="20" font-size="14" text-anchor="middle" class="uml-heading"><tspan x="469" dy="0">Nutrition and Body Measurements</tspan></text>
     <path d="M 102 145 L 207.5 145 L 313 68" class="uml-association"/>
     <path d="M 102 145 L 207.5 145 L 313 145" class="uml-association"/>
     <path d="M 102 145 L 207.5 145 L 313 222" class="uml-association"/>
+    <path d="M 102 145 L 207.5 145 L 313 299" class="uml-association"/>
     <circle cx="91" cy="131" r="5" class="uml-actor"/>
     <path d="M 91 136 v 17 m -11 -8 h 22 m -11 8 l -8 11 m 8 -11 l 8 11" class="uml-actor"/>
     <text x="91" y="179" font-size="14" text-anchor="middle" class="uml-label"><tspan x="91" dy="0">PT</tspan></text>
@@ -47,8 +48,10 @@
     <text x="469" y="149" font-size="14" text-anchor="middle" class="uml-label"><tspan x="469" dy="0">Create and apply meal packs</tspan></text>
     <ellipse cx="469" cy="222" rx="156" ry="29" class="uml-case"/>
     <text x="469" y="217.5" font-size="14" text-anchor="middle" class="uml-label"><tspan x="469" dy="0">Record measurements and track</tspan><tspan x="469" dy="17">progress</tspan></text>
+    <ellipse cx="469" cy="299" rx="156" ry="29" class="uml-case"/>
+    <text x="469" y="294.5" font-size="14" text-anchor="middle" class="uml-label"><tspan x="469" dy="0">Edit member-created meal packs</tspan><tspan x="469" dy="17">and notify members</tspan></text>
   </g>
-  <g transform="translate(16 663)">
+  <g transform="translate(16 740)">
     <title id="personal-trainer-group-2-title">Work Schedules and Staff Messaging</title>
     <desc id="personal-trainer-group-2-description">PT — Clock in or out and view work schedule, View pay, deductions, and penalties, Message the Administrator and view chat history</desc>
     <rect x="182" y="3" width="574" height="268" class="uml-boundary"/>
@@ -66,9 +69,9 @@
     <ellipse cx="469" cy="222" rx="156" ry="29" class="uml-case"/>
     <text x="469" y="217.5" font-size="14" text-anchor="middle" class="uml-label"><tspan x="469" dy="0">Message the Administrator and view</tspan><tspan x="469" dy="17">chat history</tspan></text>
   </g>
-  <g transform="translate(16 948)">
+  <g transform="translate(16 1025)">
     <title id="personal-trainer-group-3-title">Store and Orders</title>
-    <desc id="personal-trainer-group-3-description">PT — Browse products, Create or list products when authorized, Approve orders when authorized</desc>
+    <desc id="personal-trainer-group-3-description">PT — Browse products, Create or list products when authorized, Process counter sales and handle product consultations when authorized</desc>
     <rect x="182" y="3" width="574" height="268" class="uml-boundary"/>
     <text x="469" y="20" font-size="14" text-anchor="middle" class="uml-heading"><tspan x="469" dy="0">Store and Orders</tspan></text>
     <path d="M 102 145 L 207.5 145 L 313 68" class="uml-association"/>
@@ -82,6 +85,6 @@
     <ellipse cx="469" cy="145" rx="156" ry="29" class="uml-case"/>
     <text x="469" y="140.5" font-size="14" text-anchor="middle" class="uml-label"><tspan x="469" dy="0">Create or list products when</tspan><tspan x="469" dy="17">authorized</tspan></text>
     <ellipse cx="469" cy="222" rx="156" ry="29" class="uml-case"/>
-    <text x="469" y="226" font-size="14" text-anchor="middle" class="uml-label"><tspan x="469" dy="0">Approve orders when authorized</tspan></text>
+    <text x="469" y="217.5" font-size="14" text-anchor="middle" class="uml-label"><tspan x="469" dy="0">Process counter sales and</tspan><tspan x="469" dy="17">handle product consultations</tspan></text>
   </g>
 </svg>

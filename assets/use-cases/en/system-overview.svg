@@ -11,7 +11,7 @@
   <rect width="792" height="644" fill="#ffffff"/>
   <g transform="translate(16 16)">
     <title id="system-overview-title">Gym Management SaaS Platform</title>
-    <desc id="system-overview-description">Member — View membership, training schedule, and progress, Place and pay for orders. PT — Manage training and nutrition plans, Clock in or out and view work schedule. Employee — Clock in or out and view work schedule. Administrator — Manage gym operations and view reports, View and pay SaaS invoices. Platform Administrator — Manage tenants, SaaS plans, and collections</desc>
+    <desc id="system-overview-description">Member — View membership, training schedule, and progress, Browse and ask about products, pay by QR or cash at the gym counter. PT — Manage training and nutrition plans, Clock in or out and view work schedule. Employee — Clock in or out and view work schedule. Administrator — Manage gym operations and view reports, View and pay SaaS invoices. Platform Administrator — Manage tenants, SaaS plans, and collections</desc>
     <rect x="182" y="34" width="396" height="576" class="uml-boundary"/>
     <text x="380" y="51" font-size="14" text-anchor="middle" class="uml-heading"><tspan x="380" dy="0">Gym Management SaaS Platform</tspan></text>
     <path d="M 102 137.5 L 163 137.5 L 224 99" class="uml-association"/>
@@ -40,7 +40,7 @@
     <ellipse cx="380" cy="99" rx="156" ry="29" class="uml-case"/>
     <text x="380" y="94.5" font-size="14" text-anchor="middle" class="uml-label"><tspan x="380" dy="0">View membership, training schedule,</tspan><tspan x="380" dy="17">and progress</tspan></text>
     <ellipse cx="380" cy="176" rx="156" ry="29" class="uml-case"/>
-    <text x="380" y="180" font-size="14" text-anchor="middle" class="uml-label"><tspan x="380" dy="0">Place and pay for orders</tspan></text>
+    <text x="380" y="171.5" font-size="14" text-anchor="middle" class="uml-label"><tspan x="380" dy="0">Browse and ask about products</tspan><tspan x="380" dy="17">Pay by QR or cash at the counter</tspan></text>
     <ellipse cx="380" cy="253" rx="156" ry="29" class="uml-case"/>
     <text x="380" y="257" font-size="14" text-anchor="middle" class="uml-label"><tspan x="380" dy="0">Manage training and nutrition plans</tspan></text>
     <ellipse cx="380" cy="330" rx="156" ry="29" class="uml-case"/>

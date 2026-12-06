@@ -1,39 +1,42 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="792" height="490" viewBox="0 0 792 490" font-family="Arial, sans-serif" fill="#172d3b" role="img" aria-labelledby="diagram-title">
-  <title id="diagram-title">SaaS Subscription Management</title>
+<svg xmlns="http://www.w3.org/2000/svg" width="850" height="492" viewBox="0 0 850 492" font-family="Arial, sans-serif" fill="#172d3b" role="img" aria-labelledby="diagram-title diagram-description">
+  <title id="diagram-title">Gym Onboarding and SaaS Subscription Management</title>
+  <desc id="diagram-description">A Platform Administrator verifies direct transfers and manually sets up the tenant and initial Administrator, and manages annual invoices. A gym applicant can register and pay via VietQR. The payment provider confirms the transfer. The platform creates a tenant and emails an activation link. The gym Administrator activates the account, creates staff accounts, and pays annual renewal invoices.</desc>
   <style>
-.uml-boundary{fill:none;stroke:#8294a3;stroke-width:1}
-.uml-case{fill:#eef6fa;stroke:#34647b;stroke-width:1.2}
-.uml-association{fill:none;stroke:#526979;stroke-width:1.15}
-.uml-actor{fill:none;stroke:#172d3b;stroke-width:1.5;stroke-linecap:round}
-.uml-heading{font-weight:600}
-.uml-label{font-weight:400}
+    .boundary{fill:none;stroke:#8294a3;stroke-width:1}
+    .case{fill:#eef6fa;stroke:#34647b;stroke-width:1.2}
+    .association{fill:none;stroke:#526979;stroke-width:1.15}
+    .actor{fill:none;stroke:#172d3b;stroke-width:1.5;stroke-linecap:round}
+    .label{font-size:14px;text-anchor:middle}
   </style>
-  <rect width="792" height="490" fill="#ffffff"/>
-  <g transform="translate(16 16)">
-    <title id="saas-subscriptions-title">SaaS Subscription Management</title>
-    <desc id="saas-subscriptions-description">Platform Administrator — Provision tenants and invite administrators, Configure and assign subscription plans, Issue invoices per billing period, Track payments and outstanding balances. Administrator — View, download, and pay SaaS invoices</desc>
-    <rect x="182" y="34" width="396" height="422" class="uml-boundary"/>
-    <text x="380" y="51" font-size="14" text-anchor="middle" class="uml-heading"><tspan x="380" dy="0">SaaS Subscription Management</tspan></text>
-    <path d="M 102 214.5 L 163 214.5 L 224 99" class="uml-association"/>
-    <path d="M 102 214.5 L 163 214.5 L 224 176" class="uml-association"/>
-    <path d="M 102 214.5 L 163 214.5 L 224 253" class="uml-association"/>
-    <path d="M 102 214.5 L 163 214.5 L 224 330" class="uml-association"/>
-    <circle cx="91" cy="200.5" r="5" class="uml-actor"/>
-    <path d="M 91 205.5 v 17 m -11 -8 h 22 m -11 8 l -8 11 m 8 -11 l 8 11" class="uml-actor"/>
-    <text x="91" y="248.5" font-size="14" text-anchor="middle" class="uml-label"><tspan x="91" dy="0">Platform Administrator</tspan></text>
-    <path d="M 658 407 L 597 407 L 536 407" class="uml-association"/>
-    <circle cx="669" cy="393" r="5" class="uml-actor"/>
-    <path d="M 669 398 v 17 m -11 -8 h 22 m -11 8 l -8 11 m 8 -11 l 8 11" class="uml-actor"/>
-    <text x="669" y="441" font-size="14" text-anchor="middle" class="uml-label"><tspan x="669" dy="0">Administrator</tspan></text>
-    <ellipse cx="380" cy="99" rx="156" ry="29" class="uml-case"/>
-    <text x="380" y="94.5" font-size="14" text-anchor="middle" class="uml-label"><tspan x="380" dy="0">Provision tenants and invite</tspan><tspan x="380" dy="17">administrators</tspan></text>
-    <ellipse cx="380" cy="176" rx="156" ry="29" class="uml-case"/>
-    <text x="380" y="171.5" font-size="14" text-anchor="middle" class="uml-label"><tspan x="380" dy="0">Configure and assign subscription</tspan><tspan x="380" dy="17">plans</tspan></text>
-    <ellipse cx="380" cy="253" rx="156" ry="29" class="uml-case"/>
-    <text x="380" y="257" font-size="14" text-anchor="middle" class="uml-label"><tspan x="380" dy="0">Issue invoices per billing period</tspan></text>
-    <ellipse cx="380" cy="330" rx="156" ry="29" class="uml-case"/>
-    <text x="380" y="325.5" font-size="14" text-anchor="middle" class="uml-label"><tspan x="380" dy="0">Track payments and outstanding</tspan><tspan x="380" dy="17">balances</tspan></text>
-    <ellipse cx="380" cy="407" rx="156" ry="29" class="uml-case"/>
-    <text x="380" y="402.5" font-size="14" text-anchor="middle" class="uml-label"><tspan x="380" dy="0">View, download, and pay SaaS</tspan><tspan x="380" dy="17">invoices</tspan></text>
+  <rect width="850" height="492" fill="#fff"/>
+  <rect x="204" y="30" width="442" height="432" class="boundary"/>
+  <text x="425" y="54" class="label" font-weight="600">Gym Onboarding and SaaS Subscription Management</text>
+
+  <path d="M105 114 H168 L248 105 M105 114 H168 V403 H248" class="association"/>
+  <path d="M746 175 H602 M678 251 H602 M746 365 H674 L602 327 M746 365 H674 L602 403" class="association"/>
+
+  <g class="actor">
+    <circle cx="94" cy="100" r="5"/>
+    <path d="M94 105 v17 m-11 -8 h22 m-11 8 l-8 11 m8 -11 l8 11"/>
+    <circle cx="757" cy="161" r="5"/>
+    <path d="M757 166 v17 m-11 -8 h22 m-11 8 l-8 11 m8 -11 l8 11"/>
+    <circle cx="757" cy="351" r="5"/>
+    <path d="M757 356 v17 m-11 -8 h22 m-11 8 l-8 11 m8 -11 l8 11"/>
   </g>
+  <text x="94" y="151" class="label">Platform Administrator</text>
+  <text x="757" y="212" class="label">Gym applicant</text>
+  <text x="757" y="403" class="label">Gym Administrator</text>
+  <rect x="678" y="226" width="158" height="50" rx="4" class="boundary"/>
+  <text x="757" y="246" class="label">«External system»<tspan x="757" dy="17">VietQR payment provider</tspan></text>
+
+  <ellipse cx="425" cy="105" rx="177" ry="29" class="case"/>
+  <text x="425" y="101" class="label">Verify direct transfer and manually<tspan x="425" dy="17">create the tenant and Administrator</tspan></text>
+  <ellipse cx="425" cy="175" rx="177" ry="29" class="case"/>
+  <text x="425" y="180" class="label">Register and pay by VietQR</text>
+  <ellipse cx="425" cy="251" rx="177" ry="29" class="case"/>
+  <text x="425" y="247" class="label">Confirm payment, create tenant<tspan x="425" dy="17">and email Administrator invitation</tspan></text>
+  <ellipse cx="425" cy="327" rx="177" ry="29" class="case"/>
+  <text x="425" y="323" class="label">Activate Administrator account<tspan x="425" dy="17">and create staff accounts</tspan></text>
+  <ellipse cx="425" cy="403" rx="177" ry="29" class="case"/>
+  <text x="425" y="399" class="label">Manage and pay annual<tspan x="425" dy="17">renewal invoices</tspan></text>
 </svg>
